@@ -1,3 +1,8 @@
+# db
+db/
+
+.vscode
+
 # Logs
 logs
 *.log
