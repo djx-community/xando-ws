@@ -306,12 +306,12 @@ export default (server: HttpServer): IoServer => {
                 message: "Opponent left the Room",
               },
             });
-          } catch (e) {}
+          } catch (e) { }
 
           socketHelper.endMatch(match.id).then(async () => {
             try {
               await socketHelper.deletePlayer(socket.id);
-            } catch (e) {}
+            } catch (e) { }
           });
         }
       }
